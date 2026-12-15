@@ -1,37 +1,14 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=00bba7&text=Hi,%20i'm%20Ali%20Almalki&desc=Full-stack%20Web%20Developer&descAlignY=55&animation=fadeIn&section=header&textBg=false&fontColor=FFFFFF&reversal=false&fontAlignY=40&fontSize=50" width="100%" alt="header"/>
-</p>
-
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=alialmalkisa&style=for-the-badge&color=00bba7&labelColor=0d1117&label=Profile+Views)
-
-</div>
-
-* 🌍  I'm based in Makkah, Saudi Arabia
-* 🔭 I’m constantly **working on myself**
-* 🌱 I’m currently learning **new backend and frontend techniques**
-* 🖥️  Visit my website at [alialmalki.sa](http://alialmalki.sa)
-* ✉️  You can contact me at [dev.alialmalki@gmail.com](mailto:dev.alialmalki@gmail.com)
-
-<p>
-  <h3>My Skills</h3>
-  <a href="#">
-    <img src="https://skillicons.dev/icons?i=html,js,ts,css,php,laravel,tailwind,react,vue,alpinejs,mysql,git,github,docker,figma" />
-  </a>
-</p>
-
-<!-- Redrawn daily by .github/workflows/github-stats.yml; matches alialmalki.sa/about. -->
-<p>
-  <a href="https://alialmalki.sa/about">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
-      <img src="./assets/github-stats-light.svg" width="100%" alt="GitHub contribution stats for AliAlmalkiSA over the last 12 months: total contributions, active days, current and longest streaks, and busiest day" />
-    </picture>
-  </a>
-</p>
+<!-- The terminal is redrawn daily by .github/workflows/github-stats.yml from scripts/profile-terminal.mjs. -->
+<a href="https://alialmalki.sa">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+    <img src="./assets/terminal-light.svg" width="100%" alt="Ali Almalki — full-stack web developer in Makkah, Saudi Arabia, open to freelance. Building web systems at Umm Al-Qura University since 2019. Stack: Laravel, Livewire, Filament, PHP, React, Vue, TypeScript, Tailwind, Alpine.js, MySQL, Docker, Git, Figma. Live GitHub stats for the last 12 months." />
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00bba7&descAlignY=55&animation=fadeIn&section=footer&textBg=false&fontColor=FFFFFF&reversal=false&fontAlignY=40&fontSize=50" width="100%" alt="footer"/>
+  <a href="https://alialmalki.sa">alialmalki.sa</a> ·
+  <a href="https://linkedin.com/in/AliAlmalkiSA/">LinkedIn</a> ·
+  <a href="mailto:dev.alialmalki@gmail.com">dev.alialmalki@gmail.com</a>
 </p>

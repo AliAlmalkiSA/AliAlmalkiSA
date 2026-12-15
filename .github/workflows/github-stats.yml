@@ -1,7 +1,7 @@
-name: Update GitHub stats card
+name: Update README terminal
 
-# Redraws assets/github-stats-{light,dark}.svg (the stats cards in the README) from
-# the latest contribution data and commits them only when something changed.
+# Redraws assets/terminal-{light,dark}.svg — the README's terminal window, which
+# includes live contribution stats — and commits only when something changed.
 on:
   schedule:
     # Daily at 00:17 Makkah time (21:17 UTC), just after the day rolls over.
@@ -10,7 +10,7 @@ on:
   push:
     branches: [main]
     paths:
-      - scripts/github-stats.mjs
+      - scripts/**
       - .github/workflows/github-stats.yml
 
 permissions:
@@ -30,17 +30,17 @@ jobs:
         with:
           node-version: 22
 
-      - name: Draw the stats cards
-        run: node scripts/github-stats.mjs
+      - name: Draw the terminal
+        run: node scripts/profile-terminal.mjs
 
-      - name: Commit if the cards changed
+      - name: Commit if the images changed
         run: |
-          git add assets/github-stats-light.svg assets/github-stats-dark.svg
+          git add assets/terminal-light.svg assets/terminal-dark.svg
           if git diff --cached --quiet; then
-            echo "Stats unchanged; nothing to commit."
+            echo "Images unchanged; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update GitHub stats card"
+          git commit -m "Update README terminal"
           git push
