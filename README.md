@@ -12,3 +12,7 @@
   <a href="https://linkedin.com/in/AliAlmalkiSA/">LinkedIn</a> ·
   <a href="mailto:dev.alialmalki@gmail.com">dev.alialmalki@gmail.com</a>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=alialmalkisa&style=flat-square&color=00bba7&label=profile+views" alt="Profile views" />
+</p>
