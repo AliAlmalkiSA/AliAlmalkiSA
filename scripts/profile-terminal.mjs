@@ -56,13 +56,22 @@ const fmt = (day) => shortDate.format(parseDay(day.date));
 const plural = (n, one, many) => `${num.format(n)} ${n === 1 ? one : many}`;
 const pad = (s, n) => s.padEnd(n, " ");
 
-const STACK = ["laravel", "livewire", "filament", "php", "react", "vue", "typescript", "tailwind", "alpine.js", "mysql", "docker", "git", "figma"];
+// Same skills and order as the Skills page on alialmalki.sa.
+const STACK = [
+  "html", "css", "javascript", "typescript", "react", "vue",
+  "php", "laravel", "livewire", "alpine.js", "filament", "tailwind",
+  "framer-motion", "gsap", "mysql", "git", "docker", "figma",
+];
+// 6 per row in 15-character columns: the longest name (framer-motion, 13) keeps a
+// two-space gap and the widest row stays inside the window's ~87 columns.
+const STACK_PER_ROW = 6;
+const STACK_COL = 15;
 
 // Each block is a command and its output; output lines are lists of [text, class].
 function sessionFor(s) {
   const stackRows = [];
-  for (let i = 0; i < STACK.length; i += 7) {
-    stackRows.push([[STACK.slice(i, i + 7).map((name) => pad(name, 12)).join("").trimEnd(), "acc"]]);
+  for (let i = 0; i < STACK.length; i += STACK_PER_ROW) {
+    stackRows.push([[STACK.slice(i, i + STACK_PER_ROW).map((name) => pad(name, STACK_COL)).join("").trimEnd(), "acc"]]);
   }
 
   const key = (k) => [pad(k, 15), "key"];
