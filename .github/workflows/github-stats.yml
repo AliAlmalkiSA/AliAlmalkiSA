@@ -1,0 +1,46 @@
+name: Update GitHub stats card
+
+# Redraws assets/github-stats-{light,dark}.svg (the stats cards in the README) from
+# the latest contribution data and commits them only when something changed.
+on:
+  schedule:
+    # Daily at 00:17 Makkah time (21:17 UTC), just after the day rolls over.
+    - cron: "17 21 * * *"
+  workflow_dispatch: # "Run workflow" button for an immediate refresh
+  push:
+    branches: [main]
+    paths:
+      - scripts/github-stats.mjs
+      - .github/workflows/github-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-stats
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Draw the stats cards
+        run: node scripts/github-stats.mjs
+
+      - name: Commit if the cards changed
+        run: |
+          git add assets/github-stats-light.svg assets/github-stats-dark.svg
+          if git diff --cached --quiet; then
+            echo "Stats unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update GitHub stats card"
+          git push

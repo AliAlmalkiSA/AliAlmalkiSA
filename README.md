@@ -21,10 +21,16 @@
   </a>
 </p>
 
-<details>
-  <summary><h3 align="left">Click here for <b>Github Stats</b>  :zap:</h3></summary>
-  <p><img src="https://github-contribution-stats.vercel.app/api/?username=AliAlmalkiSA" alt="AliAlmalkiSA" /></p>
-</details>
+<!-- Redrawn daily by .github/workflows/github-stats.yml; matches alialmalki.sa/about. -->
+<p>
+  <a href="https://alialmalki.sa/about">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+      <img src="./assets/github-stats-light.svg" width="100%" alt="GitHub contribution stats for AliAlmalkiSA over the last 12 months: total contributions, active days, current and longest streaks, and busiest day" />
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00bba7&descAlignY=55&animation=fadeIn&section=footer&textBg=false&fontColor=FFFFFF&reversal=false&fontAlignY=40&fontSize=50" width="100%" alt="footer"/>
